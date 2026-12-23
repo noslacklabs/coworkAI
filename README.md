@@ -7,7 +7,7 @@ AI Cowork is a self-hosted team AI workspace. It runs as **two independent FastA
 
 The two backends do not call each other. Each has its own entry point, dependency file and SQLite database. The only thing they share is the `ENCRYPTION_KEY` in the root `.env` (see [Configuration](#configuration)).
 
-**Planned:** Agent Studio, a Langflow-style visual builder for agents and multi-agent workflows. See [Roadmap](#roadmap-agent-studio-visual-agent-builder). None of it is implemented yet.
+**Planned:** Agent Studio, a Langflow-style visual builder for agents and multi-agent workflows. See [Roadmap](#roadmap-agent-studio-visual-agent-builder). None of it is in this repository yet. Agents can already be built and orchestrated on a Langflow canvas with the blocks in [agent-configurator](https://github.com/noslacklabs/agent-configurator), and tested with [Agent-Evaluation](https://github.com/noslacklabs/Agent-Evaluation).
 
 ---
 
@@ -519,7 +519,7 @@ The constants `CHUNK_SIZE = 500`, `CHUNK_OVERLAP = 50` and `TOP_K = 3` are set i
 
 ## Roadmap: Agent Studio (visual agent builder)
 
-> **Status: planned, nothing implemented yet.** Everything in this section is a proposal. No Agent Studio code, routes, tables or UI exist in the repository today.
+> **Status: planned, nothing implemented yet.** Everything in this section is a proposal. No Agent Studio code, routes, tables or UI exist in the repository today. Until then, [agent-configurator](https://github.com/noslacklabs/agent-configurator) gives you agent building and orchestration as blocks for a separate Langflow server.
 
 ### Goal
 
